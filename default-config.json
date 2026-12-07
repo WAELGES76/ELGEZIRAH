@@ -1,0 +1,1731 @@
+{
+  "company": {
+    "nameAr": "الجزيرة للهندسة والتوريدات",
+    "nameEn": "Elgezirah Engineering & Supplies",
+    "taglineAr": "وكلاء تجاريون للطلمبات بأنواعها",
+    "taglineEn": "Commercial Agents for All Kinds of Pumps",
+    "heroBadgeAr": "الوكيل الوحيد في جمهورية مصر العربية — Lubi · Pactel · Sagar",
+    "heroBadgeEn": "Sole Agent in Egypt — Lubi · Pactel · Sagar",
+    "heroTitleAr": "حلول هندسية متكاملة لمستقبل أقوى",
+    "heroTitleEn": "Engineering Solutions for a Stronger Future",
+    "heroSubtitleAr": "حلول هندسية متكاملة للمزارع، أنظمة الري، الطاقة الشمسية، المصانع، والشركات الكبرى — توريد ودعم فني شامل من مخازننا في مصر.",
+    "heroSubtitleEn": "Integrated engineering solutions for farms, irrigation systems, solar power, industrial factories, and major enterprises across Egypt.",
+    "aboutHeadingAr": "نبذة عن شركة الجزيرة للهندسة والتوريدات",
+    "aboutHeadingEn": "About Elgezirah Engineering & Supplies",
+    "aboutIntroAr": "الجزيرة للهندسة والتوريدات هي الوكيل الوحيد في جمهورية مصر العربية لطلمبات ومحركات لوبي الهندية، وأسلاك لف المحركات لوبي الهندية، ومجموعات إطفاء الحريق والخلايا الشمسية لوبي الهندية، ومواسير الأعماق ساجار uPVC الهندية، وكابلات الأعماق الغاطسة باكتل التركية. كما نوفر توريد كابلات الطاقة الشمسية سيفال التركية، وفق احتياجات المشروع والتوافر.",
+    "aboutIntroEn": "Elgezirah Engineering & Supplies is the sole agent in Egypt for Lubi Indian pumps, motors, winding wires, fire-fighting systems and solar modules; Sagar Indian uPVC column pipes; and Pactel Turkish submersible cables. We also supply Seval Turkish solar power cables, subject to project requirements and availability.",
+    "aboutExtraAr": "ونحن نعمل في مصر في هذا المجال منذ عشرات السنين وتتميز شركتنا بمزايا فريدة تضعها في مقدمة شركات التوريدات الهندسية:",
+    "aboutExtraEn": "With decades of trusted presence in Egypt, our company delivers decisive advantages for agricultural, industrial, and national projects:",
+    "statExperience": "30+",
+    "statAgencies": "4",
+    "statBranches": "3"
+  },
+  "contact": {
+    "domain": "elgeszirah-es.com",
+    "showWhatsapp": true,
+    "whatsappNumber": "201006244033",
+    "whatsappDisplay": "01006244033",
+    "showFacebook": true,
+    "facebookUrl": "https://www.facebook.com/ELGEZIRAH.ENGINEERING.AND.SUPPLIES/?locale=ar_AR",
+    "extraSocials": [
+      {
+        "id": "chairman-whatsapp",
+        "platform": "whatsapp",
+        "url": "https://wa.me/201222198152",
+        "labelAr": "واتس رئيس مجلس الإدارة",
+        "labelEn": "Chairman WhatsApp",
+        "enabled": true
+      }
+    ],
+    "accountsEmail": "account@elgeszirah-es.com",
+    "salesEmail": "elgezirahes@gmail.com",
+    "salesEmails": [
+      "elgezirahes@gmail.com",
+      "waelges1@gmail.com",
+      "sales@elgeszirah-es.com"
+    ],
+    "branches": [
+      {
+        "id": "cairo",
+        "name": {
+          "ar": "فرع القاهرة (المقر الرئيسي)",
+          "en": "Cairo Branch (Headquarters)"
+        },
+        "address": {
+          "ar": "58 شارع ذاكر حسين – الحي السابع – مدينة نصر – الدور الأول – القاهرة",
+          "en": "58 Zaker Hussein Street, District 7, Nasr City, 1st Floor, Cairo, Egypt"
+        },
+        "phones": [
+          "(02) 23896346",
+          "(02) 23896371"
+        ],
+        "telLinks": [
+          "+20223896346",
+          "+20223896371"
+        ],
+        "fax": "(02) 23897045",
+        "mobiles": [
+          "01006244033",
+          "01222198152"
+        ],
+        "mobileLinks": [
+          "+201006244033",
+          "+201222198152"
+        ],
+        "whatsapp": "201006244033",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=30.044351781882416,31.339446784884913"
+      },
+      {
+        "id": "delta",
+        "name": {
+          "ar": "فرع الدلتا",
+          "en": "Delta Branch"
+        },
+        "address": {
+          "ar": "45 شارع أحمد عرابي – شبين الكوم – محافظة المنوفية – الدور الرابع",
+          "en": "45 Ahmed Orabi Street, Shibin El Kom, Monufia, 4th Floor, Egypt"
+        },
+        "phones": [
+          "(048) 2076046"
+        ],
+        "telLinks": [
+          "+20482076046"
+        ],
+        "fax": "(048) 2076046",
+        "mobiles": [],
+        "mobileLinks": [],
+        "whatsapp": "",
+        "mapUrl": "https://www.google.com/maps/search/?api=1&query=45+Ahmed+Orabi+St+Shibin+El+Kom+Monufia+Egypt"
+      }
+    ]
+  },
+  "images": {
+    "logo": "./images/ges-emblem.webp",
+    "heroBackground": "./media/optimized/header-pivot-360-4k.webp",
+    "heroPanorama": "./media/company-panorama.webp",
+    "bgAgriculture": "./media/optimized/bg-agriculture.webp",
+    "bgSolar": "./media/optimized/bg-solar.webp",
+    "bgFactory": "./media/optimized/bg-factory.webp",
+    "bgIrrigation": "./media/optimized/bg-irrigation.webp",
+    "contactFarm": "./media/contact-farm.webp",
+    "sectorCables": "./media/sector-pipes-cables.webp",
+    "pumpVisual": "./media/farm-well-scene.webp"
+  },
+  "imageStyles": {},
+  "theme": {
+    "primaryColor": "#071742",
+    "secondaryColor": "#0284C7",
+    "accentColor": "#D97706",
+    "fontScale": 100,
+    "enableAnimations": true,
+    "enable3dImages": false,
+    "tilt3dStrength": 100,
+    "enable3dGloss": false,
+    "heroMotion": "kenburns",
+    "heroMotionSpeed": 24,
+    "conveyorSpeed": 46,
+    "tvMode": "panorama-water",
+    "tvInterval": 5,
+    "waterFloorEffect": false,
+    "showFloatingParticles": false,
+    "headerShimmer": false,
+    "cardTiltHover": false
+  },
+  "sections": {
+    "showKpis": true,
+    "showConveyor": true,
+    "showAbout": true,
+    "showCatalog": true,
+    "showCalculator": true,
+    "showSectors": true,
+    "showBranches": true
+  },
+  "soleAgencies": [
+    {
+      "id": "lubi-pumps",
+      "productId": "ss-deep-well-pumps",
+      "origin": {
+        "ar": "الهند",
+        "en": "India"
+      },
+      "title": {
+        "ar": "الوكيل الوحيد لطلمبات ومحركات لوبي الهندية",
+        "en": "Sole Agent for Lubi Indian Pumps & Motors"
+      },
+      "desc": {
+        "ar": "طلمبات ومحركات أعماق غاطسة، وطلمبات سطحية ورأسية وصرف، لتطبيقات الآبار والري والمصانع.",
+        "en": "Submersible pumps and motors, surface, vertical and drainage pumps for wells, irrigation and industry."
+      }
+    },
+    {
+      "id": "lubi-wires",
+      "productId": "winding-wires",
+      "origin": {
+        "ar": "الهند",
+        "en": "India"
+      },
+      "title": {
+        "ar": "الوكيل الوحيد لأسلاك لف المحركات لوبي الهندية",
+        "en": "Sole Agent for Lubi Indian Winding Wires"
+      },
+      "desc": {
+        "ar": "أسلاك لف المحركات الغاطسة من لوبي، لتطبيقات الصيانة ولف المحركات.",
+        "en": "Lubi winding wires for submersible motor maintenance and rewinding."
+      }
+    },
+    {
+      "id": "lubi-fire",
+      "productId": "fire-fighting",
+      "origin": {
+        "ar": "الهند",
+        "en": "India"
+      },
+      "title": {
+        "ar": "الوكيل الوحيد لمجموعات إطفاء الحريق لوبي الهندية",
+        "en": "Sole Agent for Lubi Indian Fire-Fighting Systems"
+      },
+      "desc": {
+        "ar": "مجموعات طلمبات إطفاء الحريق لوبي لخدمة المشروعات والمنشآت.",
+        "en": "Lubi fire-fighting pump sets for projects and facilities."
+      }
+    },
+    {
+      "id": "lubi-solar",
+      "productId": "solar-cells",
+      "origin": {
+        "ar": "الهند",
+        "en": "India"
+      },
+      "title": {
+        "ar": "الوكيل الوحيد للخلايا الشمسية لوبي الهندية",
+        "en": "Sole Agent for Lubi Indian Solar Modules"
+      },
+      "desc": {
+        "ar": "خلايا لوبي الشمسية لحلول الطاقة وتشغيل الطلمبات وفق متطلبات المشروع.",
+        "en": "Lubi photovoltaic modules for energy and solar pumping applications."
+      }
+    },
+    {
+      "id": "sagar-upvc-pipes",
+      "productId": "sagar-upvc-pipes",
+      "origin": {
+        "ar": "الهند",
+        "en": "India"
+      },
+      "title": {
+        "ar": "الوكيل الوحيد لمواسير الأعماق ساجار uPVC الهندية",
+        "en": "Sole Agent for Sagar Indian uPVC Column Pipes"
+      },
+      "desc": {
+        "ar": "مواسير أعماق ساجار uPVC لتطبيقات الآبار والطلمبات الغاطسة.",
+        "en": "Sagar uPVC column pipes for wells and submersible pump installations."
+      }
+    },
+    {
+      "id": "paktel-cables",
+      "productId": "paktel-cables",
+      "origin": {
+        "ar": "تركيا",
+        "en": "Turkey"
+      },
+      "title": {
+        "ar": "الوكيل الوحيد لكابلات الأعماق الغاطسة باكتل التركية",
+        "en": "Sole Agent for Pactel Turkish Submersible Cables"
+      },
+      "desc": {
+        "ar": "كابلات باكتل التركية لتطبيقات الآبار والطلمبات الغاطسة، مع توفير كابلات الطاقة الشمسية سيفال التركية حسب المتاح.",
+        "en": "Pactel Turkish cables for wells and submersible pumps, plus Seval Turkish solar power cables subject to availability."
+      }
+    }
+  ],
+  "companyPillars": [
+    {
+      "num": "01",
+      "title": {
+        "ar": "الصدق والأمانة في المعاملة",
+        "en": "Honesty & Integrity"
+      },
+      "desc": {
+        "ar": "الصدق والأمانة الكاملة في المعاملة تجاه جميع عملائنا منذ بدء نشاط الشركة.",
+        "en": "Unwavering honesty and transparency in dealing with every customer since our inception."
+      }
+    },
+    {
+      "num": "02",
+      "title": {
+        "ar": "الالتزام التام بالمواعيد والضمان",
+        "en": "Full Commitment & Warranty"
+      },
+      "desc": {
+        "ar": "الالتزام التام تجاه عملائنا في مواعيد التوريد والتركيب والضمان وخدمات ما بعد البيع.",
+        "en": "Full commitment to delivery timelines, professional installation, warranty, and after-sales service."
+      }
+    },
+    {
+      "num": "03",
+      "title": {
+        "ar": "استشارات فنية هندسية دقيقة",
+        "en": "Accurate Technical Consultations"
+      },
+      "desc": {
+        "ar": "تقديم الاستشارات الفنية الدقيقة لجميع العملاء لاختيار الطلمبات والمواتير الأنسب لتحقيق أهدافهم.",
+        "en": "Providing accurate engineering consultations to size the right equipment for every project goal."
+      }
+    },
+    {
+      "num": "04",
+      "title": {
+        "ar": "أسعار تنافسية وخامات عالية",
+        "en": "Competitive Pricing & Top Quality"
+      },
+      "desc": {
+        "ar": "أسعارنا التنافسية المباشرة كوكيل وحيد مع أفضل جودة للمنتجات والخامات القياسية العالمية.",
+        "en": "Direct sole-agent competitive pricing paired with superior product quality and raw materials."
+      }
+    },
+    {
+      "num": "05",
+      "title": {
+        "ar": "توافر جميع قطع الغيار في الحال",
+        "en": "Immediate Spare Parts Availability"
+      },
+      "desc": {
+        "ar": "توفير جميع قطع الغيار الأصلية في الحال بمخازن الشركة بأسعار تنافسية دون أي تأخير.",
+        "en": "Immediate availability of genuine spare parts from local stock at competitive prices."
+      }
+    },
+    {
+      "num": "06",
+      "title": {
+        "ar": "صيانة كاملة مع ضمان الصيانة",
+        "en": "Complete Maintenance with Warranty"
+      },
+      "desc": {
+        "ar": "توفير الصيانة الكاملة لجميع منتجات الشركة مع تقديم ضمان معتمد على أعمال الصيانة.",
+        "en": "Comprehensive maintenance and servicing for all supplied products backed by a service warranty."
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": "ss-deep-well-pumps",
+      "slug": "lubi-stainless-steel-submersible-deep-well-pumps",
+      "category": "deep-well-pumps",
+      "isPumpMenu": true,
+      "brand": {
+        "ar": "لوبي (Lubi)",
+        "en": "Lubi"
+      },
+      "origin": {
+        "ar": "تصنيع الهند",
+        "en": "Made in India"
+      },
+      "image": "./images/ss-deep-well-pumps.webp",
+      "shortTitle": {
+        "ar": "طلمبات أعماق غاطسة استانلس ستيل بالكامل",
+        "en": "Stainless Steel Submersible Deep Well Pumps"
+      },
+      "title": {
+        "ar": "طلمبات أعماق غاطسة استانلس ستيل بالكامل ماركة لوبي تصنيع الهند",
+        "en": "Lubi Stainless Steel Submersible Deep Well Pumps (Made in India)"
+      },
+      "badge": {
+        "ar": "4\" – 10\" | حتى 250 حصان",
+        "en": "4\" – 10\" | Up to 250 HP"
+      },
+      "summary": {
+        "ar": "طلمبات كهربائية غاطسة مصنوعة بالكامل من الاستانلس ستيل 304 و 316 بمقاسات 4 و 6 و 8 و 10 بوصة وقدرات حتى 250 حصان مع ضمان التوريد والتركيب وقطع الغيار الفورية.",
+        "en": "Full stainless steel 304 & 316 submersible deep well pumps available in 4\", 6\", 8\", and 10\" sizes up to 250 HP, supplied and installed with complete accessories and warranty."
+      },
+      "paragraphs": {
+        "ar": [
+          "شركتنا الجزيرة للهندسة والتوريدات هي الوكيل الوحيد بجمهورية مصر العربية لجميع منتجات مصانع شركة لوبي الهندية، وبناءً عليه توفر شركتنا الطلمبات الكهربائية الغاطسة المصنوعة بالكامل من الاستانلس ستيل 304 و 316 وغيرها من ماركة لوبي الهندية، وتتوفر بأحجام ومقاسات مختلفة لتلبي جميع طلبات العملاء بجمهورية مصر العربية حيث يتوفر منها طلمبات \"4\"، \"6\"، \"8\"، \"10\" بوصة وتوفر الشركة قدرات حتى 250 حصان.",
+          "وتقوم الشركة بتوريد وتركيب هذه الطلمبات الغاطسة بجميع مشتملاتها من المواسير والكابلات الكهربائية الغاطسة ولوحات التحكم الكهربائية مع ضمان التوريد والتركيب، وذلك تسهيلاً وتيسيراً لجميع عملائها، كما توفر الشركة جميع قطع الغيار في الحال عند طلبها من العملاء."
+        ],
+        "en": [
+          "El Gezira Engineering & Supplies is the sole agent in the Arab Republic of Egypt for Lubi stainless steel submersible deep well pumps (Made in India). Our company provides stainless steel submersible pumps in grades 304, 316, and others, available in 4\", 6\", 8\", and 10\" sizes reaching up to 250 HP.",
+          "Our company supplies and installs all stainless steel submersible deep well pumps complete with pipes, submersible cables, and control panels backed by full warranty. We also provide all customers with genuine spare parts immediately upon request."
+        ]
+      },
+      "featuresTitle": {
+        "ar": "أبرز المميزات والخدمات المصاحبة",
+        "en": "Key Highlights & Turnkey Supply"
+      },
+      "features": {
+        "ar": [
+          "مصنوعة بالكامل من الاستانلس ستيل المقاوم للتآكل بدرجات 304 و 316 وغيرها.",
+          "متوفرة بجميع المقاسات القياسية: 4، 6، 8، و 10 بوصة.",
+          "قدرات تشغيلية متعددة تصل حتى 250 حصان.",
+          "توريد وتركيب متكامل يشمل المواسير والكابلات الغاطسة ولوحات التحكم الكهربائية.",
+          "ضمان شامل للتوريد والتركيب مع توافر جميع قطع الغيار الأصلية فورياً."
+        ],
+        "en": [
+          "Manufactured entirely from corrosion-resistant stainless steel grades 304, 316, and others.",
+          "Available in 4\", 6\", 8\", and 10\" borewell sizes.",
+          "Power ratings available up to 250 HP.",
+          "Complete supply & installation including riser pipes, submersible cables, and control panels.",
+          "Backed by full warranty and immediate spare parts availability."
+        ]
+      },
+      "specs": [
+        {
+          "label": {
+            "ar": "الماركة",
+            "en": "Brand"
+          },
+          "value": {
+            "ar": "Lubi — لوبي",
+            "en": "Lubi"
+          }
+        },
+        {
+          "label": {
+            "ar": "بلد المنشأ",
+            "en": "Origin"
+          },
+          "value": {
+            "ar": "الهند",
+            "en": "India"
+          }
+        },
+        {
+          "label": {
+            "ar": "الخامة",
+            "en": "Material"
+          },
+          "value": {
+            "ar": "استانلس ستيل 304 / 316",
+            "en": "Stainless Steel 304 / 316"
+          }
+        },
+        {
+          "label": {
+            "ar": "المقاسات",
+            "en": "Sizes"
+          },
+          "value": {
+            "ar": "4\" ، 6\" ، 8\" ، 10\" بوصة",
+            "en": "4\", 6\", 8\", 10\""
+          }
+        },
+        {
+          "label": {
+            "ar": "أقصى قدرة",
+            "en": "Max Power"
+          },
+          "value": {
+            "ar": "حتى 250 حصان",
+            "en": "Up to 250 HP"
+          }
+        },
+        {
+          "label": {
+            "ar": "الخدمات",
+            "en": "Services"
+          },
+          "value": {
+            "ar": "توريد وتركيب وضمان وقطع غيار",
+            "en": "Supply, Install, Warranty & Spares"
+          }
+        }
+      ],
+      "brandLogo": "./images/lubi-logo-transparent.webp"
+    },
+    {
+      "id": "ci-bronze-pumps",
+      "slug": "lubi-cast-iron-bronze-submersible-deep-well-pumps",
+      "category": "deep-well-pumps",
+      "isPumpMenu": true,
+      "brand": {
+        "ar": "لوبي (Lubi)",
+        "en": "Lubi"
+      },
+      "origin": {
+        "ar": "تصنيع الهند",
+        "en": "Made in India"
+      },
+      "image": "./images/ci-bronze-pumps.webp",
+      "shortTitle": {
+        "ar": "طلمبات أعماق غاطسة حديد زهر وريش برونز",
+        "en": "Cast Iron & Bronze Impeller Deep Well Pumps"
+      },
+      "title": {
+        "ar": "طلمبات أعماق غاطسة حديد زهر والريش من البرونز ماركة لوبي تصنيع الهند",
+        "en": "Lubi Submersible Deep Well Pumps (Cast Iron & Bronze Impeller) — Made in India"
+      },
+      "badge": {
+        "ar": "4\" – 12\" | حتى 250 حصان",
+        "en": "4\" – 12\" | Up to 250 HP"
+      },
+      "summary": {
+        "ar": "طلمبات أعماق غاطسة مصنوعة من الحديد الزهر والريش من البرونز وعمود استانلس ستيل بمقاسات 4 إلى 12 بوصة وقدرات حتى 250 حصان مطابقة للمواصفات القياسية العالمية.",
+        "en": "Heavy-duty cast iron submersible deep well pumps with bronze impellers and stainless steel shafts in 4\"–12\" sizes up to 250 HP, meeting global performance curves."
+      },
+      "paragraphs": {
+        "ar": [
+          "شركتنا الجزيرة للهندسة والتوريدات هي الوكيل الوحيد في جمهورية مصر العربية لجميع منتجات شركة لوبي الهندية، وبناءً عليه توفر الشركة طلمبات الأعماق الكهربائية الغاطسة من ماركة لوبي الهندية والمصنوعة من الحديد الزهر والريش من البرونز والعمود من الاستانلس ستيل عالية الجودة ومطابقة للمواصفات القياسية العالمية.",
+          "وتوفر الشركة جميع مقاسات الطلمبات \"4\"، \"6\"، \"8\"، \"10\"، \"12\" بوصة، وتتميز هذه الطلمبات بأنها مطابقة للمواصفات العالمية القياسية وتحقق جميع منحنيات الأداء الخاصة بها، وتوفر الشركة جميع قدرات الطلمبات المطلوبة في السوق المصري حتى قدرة 250 حصان.",
+          "وتقوم الشركة بتوريد وتركيب جميع أنواع هذه الطلمبات الغاطسة مع كل مشتملاتها من المواسير والكابلات الكهربائية الغاطسة ولوحات التحكم الكهربائية تيسيراً وتسهيلاً لجميع عملائها مع توفير الضمانات الكاملة الخاصة بالتوريد والتركيب لهم، كما تقوم الشركة بتوفير قطع الغيار في الحال لجميع عملائها."
+        ],
+        "en": [
+          "El Gezira Engineering & Supplies is the sole agent in the Arab Republic of Egypt for Lubi cast iron & bronze impeller submersible deep well pumps (Made in India). Built with high-grade cast iron bowls, bronze impellers, and stainless steel shafts, these pumps are engineered to meet international performance curves.",
+          "Available in 4\", 6\", 8\", 10\", and 12\" sizes with power ratings up to 250 HP to satisfy demanding agricultural, municipal, and industrial well requirements across Egypt.",
+          "Our company supplies and installs all cast iron & bronze impeller pumps complete with pipes, submersible cables, and control panels backed by full warranty, alongside immediate spare parts availability."
+        ]
+      },
+      "featuresTitle": {
+        "ar": "أبرز المواصفات والمزايا",
+        "en": "Key Specifications & Benefits"
+      },
+      "features": {
+        "ar": [
+          "جسم من الحديد الزهر عالي الجودة مع ريش من البرونز وعمود من الاستانلس ستيل.",
+          "تغطية كاملة لمقاسات الآبار من 4، 6، 8، 10 وحتى 12 بوصة.",
+          "تحقق جميع منحنيات الأداء القياسية العالمية بكفاءة هيدروليكية عالية.",
+          "قدرات متعددة متاحة في السوق المصري حتى 250 حصان.",
+          "توريد وتركيب كامل مع المواسير والكابلات ولوحات التحكم والضمان وقطع الغيار الفورية."
+        ],
+        "en": [
+          "High-grade cast iron bowls paired with durable bronze impellers and stainless steel shafts.",
+          "Wide borewell compatibility across 4\", 6\", 8\", 10\", and 12\" sizes.",
+          "Verified compliance with international standards and hydraulic performance curves.",
+          "Power ratings available up to 250 HP.",
+          "Turnkey supply, installation, warranty, and immediate spare parts support."
+        ]
+      },
+      "specs": [
+        {
+          "label": {
+            "ar": "الماركة",
+            "en": "Brand"
+          },
+          "value": {
+            "ar": "Lubi — لوبي",
+            "en": "Lubi"
+          }
+        },
+        {
+          "label": {
+            "ar": "بلد المنشأ",
+            "en": "Origin"
+          },
+          "value": {
+            "ar": "الهند",
+            "en": "India"
+          }
+        },
+        {
+          "label": {
+            "ar": "التكوين",
+            "en": "Construction"
+          },
+          "value": {
+            "ar": "حديد زهر + ريش برونز + عمود استانلس",
+            "en": "Cast Iron + Bronze Impeller + SS Shaft"
+          }
+        },
+        {
+          "label": {
+            "ar": "المقاسات",
+            "en": "Sizes"
+          },
+          "value": {
+            "ar": "4\" ، 6\" ، 8\" ، 10\" ، 12\" بوصة",
+            "en": "4\", 6\", 8\", 10\", 12\""
+          }
+        },
+        {
+          "label": {
+            "ar": "أقصى قدرة",
+            "en": "Max Power"
+          },
+          "value": {
+            "ar": "حتى 250 حصان",
+            "en": "Up to 250 HP"
+          }
+        },
+        {
+          "label": {
+            "ar": "الخدمات",
+            "en": "Services"
+          },
+          "value": {
+            "ar": "توريد وتركيب وضمان وقطع غيار",
+            "en": "Supply, Install, Warranty & Spares"
+          }
+        }
+      ],
+      "brandLogo": "./images/lubi-logo-transparent.webp"
+    },
+    {
+      "id": "ss-deep-well-motors",
+      "slug": "lubi-stainless-steel-submersible-deep-well-motors",
+      "category": "deep-well-motors",
+      "isPumpMenu": true,
+      "brand": {
+        "ar": "لوبي (Lubi)",
+        "en": "Lubi"
+      },
+      "origin": {
+        "ar": "تصنيع الهند",
+        "en": "Made in India"
+      },
+      "image": "./images/ss-deep-well-motors.webp",
+      "shortTitle": {
+        "ar": "مواتير أعماق غاطسة استانلس ستيل بالكامل",
+        "en": "Stainless Steel Submersible Deep Well Motors"
+      },
+      "title": {
+        "ar": "مواتير كهربائية أعماق غاطسة استانلس ستيل بالكامل ماركة لوبي الهندية",
+        "en": "Lubi Stainless Steel Submersible Deep Well Motors (Made in India)"
+      },
+      "badge": {
+        "ar": "NEMA Standard | حتى 250 حصان",
+        "en": "NEMA Standard | Up to 250 HP"
+      },
+      "summary": {
+        "ar": "محركات أعماق كهربائية غاطسة مصنوعة بالكامل من الاستانلس ستيل 304 و 316 قابلة لإعادة اللف ومطابقة لمواصفات NEMA وتتحمل حرارة مياه حتى 45° مئوية.",
+        "en": "Full stainless steel 304 & 316 rewindable NEMA standard submersible deep well motors rated for 45°C water temperature in 4\"–10\" sizes up to 250 HP."
+      },
+      "paragraphs": {
+        "ar": [
+          "توفر شركتنا الجزيرة للهندسة والتوريدات محركات الأعماق الكهربائية الغاطسة المصنوعة بالكامل من الاستانلس ستيل من ماركة لوبي الهندية حيث أننا الوكيل الوحيد لهم داخل جمهورية مصر العربية."
+        ],
+        "en": [
+          "El Gezira Engineering & Supplies is the sole agent in the Arab Republic of Egypt for Lubi stainless steel submersible deep well motors, engineered for demanding continuous-duty groundwater operations."
+        ]
+      },
+      "featuresTitle": {
+        "ar": "المواصفات الفنية للمحركات",
+        "en": "Technical Specifications"
+      },
+      "features": {
+        "ar": [
+          "المحركات مصنوعة بالكامل من استانلس ستيل 304 و 316 وغيرها من درجات الاستانلس ستيل المختلفة عالية الجودة.",
+          "المواتير من النوع القابل لإعادة اللف (Rewindable).",
+          "تتحمل المواتير درجة حرارة مياه تصل إلى 45 درجة مئوية.",
+          "المواتير مطابقة للمواصفات الأمريكية والأوروبية (NEMA Standard).",
+          "يتم لف هذه المواتير بسهولة ويسر بأسلاك لف معزولة بولي بروبلين مما يزيد من معاملات العزل والحرارة للعمل في ظروف المياه الصعبة.",
+          "تتوفر هذه المواتير بجميع مقاساتها: \"4\"، \"6\"، \"8\"، \"10\" بوصة.",
+          "تتوفر هذه المواتير بجميع قدراتها المختلفة حتى 250 حصان.",
+          "توفر الشركة الضمانات الكاملة على جميع هذه المواتير."
+        ],
+        "en": [
+          "Constructed entirely from high-quality stainless steel grades 304, 316, and others.",
+          "Rewindable motor design for long service life and easy servicing.",
+          "Rated for ambient water temperatures up to 45°C.",
+          "NEMA Standard compliant — matching American and European specifications.",
+          "Easily rewindable using high-grade polypropylene insulated winding wires capable of withstanding high temperatures and harsh operating conditions.",
+          "Available in all standard sizes: 4\", 6\", 8\", and 10\" inches.",
+          "Power ratings available up to 250 HP.",
+          "Backed by full company warranty."
+        ]
+      },
+      "specs": [
+        {
+          "label": {
+            "ar": "الماركة",
+            "en": "Brand"
+          },
+          "value": {
+            "ar": "Lubi — لوبي",
+            "en": "Lubi"
+          }
+        },
+        {
+          "label": {
+            "ar": "الخامة",
+            "en": "Material"
+          },
+          "value": {
+            "ar": "استانلس ستيل 304 / 316 بالكامل",
+            "en": "Full Stainless Steel 304 / 316"
+          }
+        },
+        {
+          "label": {
+            "ar": "المواصفة القياسية",
+            "en": "Standard"
+          },
+          "value": {
+            "ar": "NEMA Standard (أمريكي/أوروبي)",
+            "en": "NEMA Standard"
+          }
+        },
+        {
+          "label": {
+            "ar": "حرارة المياه",
+            "en": "Water Temp."
+          },
+          "value": {
+            "ar": "حتى 45 درجة مئوية",
+            "en": "Up to 45°C"
+          }
+        },
+        {
+          "label": {
+            "ar": "المقاسات",
+            "en": "Sizes"
+          },
+          "value": {
+            "ar": "4\" ، 6\" ، 8\" ، 10\" بوصة",
+            "en": "4\", 6\", 8\", 10\""
+          }
+        },
+        {
+          "label": {
+            "ar": "أقصى قدرة",
+            "en": "Max Power"
+          },
+          "value": {
+            "ar": "حتى 250 حصان (قابل لإعادة اللف)",
+            "en": "Up to 250 HP (Rewindable)"
+          }
+        }
+      ],
+      "brandLogo": "./images/lubi-logo-transparent.webp"
+    },
+    {
+      "id": "ss-ci-motors",
+      "slug": "lubi-stainless-steel-cast-iron-submersible-motors",
+      "category": "deep-well-motors",
+      "isPumpMenu": true,
+      "brand": {
+        "ar": "لوبي (Lubi)",
+        "en": "Lubi"
+      },
+      "origin": {
+        "ar": "تصنيع الهند",
+        "en": "Made in India"
+      },
+      "image": "./images/ss-ci-motors.webp",
+      "shortTitle": {
+        "ar": "مواتير أعماق غاطسة استانلس والقمة والقاعدة زهر",
+        "en": "Stainless Steel & Cast Iron Submersible Motors"
+      },
+      "title": {
+        "ar": "مواتير كهربائية أعماق غاطسة استانلس والقمة والقاعدة زهر ماركة لوبي تصنيع الهند",
+        "en": "Lubi Submersible Deep Well Motors from Stainless Steel & Cast Iron (Made in India)"
+      },
+      "badge": {
+        "ar": "45°C | NEMA | حتى 250 حصان",
+        "en": "45°C | NEMA | Up to 250 HP"
+      },
+      "summary": {
+        "ar": "محركات أعماق كهربائية غاطسة جسم استانلس ستيل وقمة وقاعدة من الحديد الزهر عالي الجودة، قابلة لإعادة اللف ومطابقة لمواصفات NEMA حتى 250 حصان.",
+        "en": "Rewindable stainless steel body submersible deep well motors with heavy-duty cast iron top and bottom brackets, NEMA standard, 4\"–10\" up to 250 HP."
+      },
+      "paragraphs": {
+        "ar": [
+          "توفر شركتنا الجزيرة للهندسة والتوريدات محركات الأعماق الكهربائية الغاطسة المصنوعة من الاستانلس ستيل والقمة والقاعدة من الحديد الزهر عالي الجودة من ماركة لوبي الهندية حيث أننا الوكيل الوحيد لهم داخل جمهورية مصر العربية."
+        ],
+        "en": [
+          "El Gezira Engineering & Supplies is the sole agent in the Arab Republic of Egypt for Lubi stainless steel & cast iron submersible deep well motors, combining rugged mechanical stability with NEMA standard compatibility."
+        ]
+      },
+      "featuresTitle": {
+        "ar": "المواصفات الفنية للمحركات",
+        "en": "Technical Specifications"
+      },
+      "features": {
+        "ar": [
+          "المحركات مصنوعة من الاستانلس ستيل مع قمة وقاعدة من الحديد الزهر عالي الجودة.",
+          "المواتير من النوع القابل لإعادة اللف (Rewindable).",
+          "تتحمل المواتير درجة حرارة مياه تصل إلى 45 درجة مئوية.",
+          "المواتير مطابقة للمواصفات الأمريكية والأوروبية (NEMA Standard).",
+          "يتم لف هذه المواتير بسهولة ويسر بأسلاك لف معزولة بولي بروبلين مما يرفع معاملات العزل وتحمل الحرارة في ظروف المياه الصعبة.",
+          "تتوفر بجميع المقاسات القياسية: \"4\"، \"6\"، \"8\"، \"10\" بوصة.",
+          "تتوفر بجميع قدراتها المختلفة حتى 250 حصان.",
+          "توفر الشركة الضمانات الكاملة على جميع هذه المواتير."
+        ],
+        "en": [
+          "Stainless steel motor shell complete with high-quality cast iron top and bottom brackets.",
+          "Rewindable motor construction.",
+          "Rated for water ambient temperatures up to 45°C.",
+          "NEMA Standard compliant — matching American and European standards.",
+          "Easily rewindable with high-grade polypropylene insulated winding wires for elevated thermal endurance.",
+          "Available in 4\", 6\", 8\", and 10\" sizes up to 250 HP.",
+          "Backed by comprehensive company warranty."
+        ]
+      },
+      "specs": [
+        {
+          "label": {
+            "ar": "الماركة",
+            "en": "Brand"
+          },
+          "value": {
+            "ar": "Lubi — لوبي",
+            "en": "Lubi"
+          }
+        },
+        {
+          "label": {
+            "ar": "التكوين",
+            "en": "Construction"
+          },
+          "value": {
+            "ar": "استانلس ستيل + قمة وقاعدة حديد زهر",
+            "en": "Stainless Steel + Cast Iron Top & Bottom"
+          }
+        },
+        {
+          "label": {
+            "ar": "المواصفة القياسية",
+            "en": "Standard"
+          },
+          "value": {
+            "ar": "NEMA Standard",
+            "en": "NEMA Standard"
+          }
+        },
+        {
+          "label": {
+            "ar": "حرارة المياه",
+            "en": "Water Temp."
+          },
+          "value": {
+            "ar": "حتى 45 درجة مئوية",
+            "en": "Up to 45°C"
+          }
+        },
+        {
+          "label": {
+            "ar": "المقاسات",
+            "en": "Sizes"
+          },
+          "value": {
+            "ar": "4\" ، 6\" ، 8\" ، 10\" بوصة",
+            "en": "4\", 6\", 8\", 10\""
+          }
+        },
+        {
+          "label": {
+            "ar": "أقصى قدرة",
+            "en": "Max Power"
+          },
+          "value": {
+            "ar": "حتى 250 حصان",
+            "en": "Up to 250 HP"
+          }
+        }
+      ],
+      "brandLogo": "./images/lubi-logo-transparent.webp"
+    },
+    {
+      "id": "surface-centrifugal-pumps",
+      "slug": "lubi-surface-horizontal-centrifugal-pumps",
+      "category": "surface-multistage",
+      "isPumpMenu": true,
+      "brand": {
+        "ar": "لوبي (Lubi)",
+        "en": "Lubi"
+      },
+      "origin": {
+        "ar": "تصنيع الهند",
+        "en": "Made in India"
+      },
+      "image": "./images/surface-centrifugal-pumps.webp",
+      "shortTitle": {
+        "ar": "طلمبات سطحية أفقية طاردة مركزية",
+        "en": "Surface Horizontal Centrifugal Pumps"
+      },
+      "title": {
+        "ar": "طلمبات سطحية طاردة مركزية ماركة لوبي الهندية",
+        "en": "Lubi Surface Horizontal Centrifugal Pumps (Made in India)"
+      },
+      "badge": {
+        "ar": "مونوبلوك & Split Case | حتى 400 حصان",
+        "en": "Monoblock & Split Case | Up to 400 HP"
+      },
+      "summary": {
+        "ar": "تشكيلة شاملة من الطلمبات السطحية الأفقية الطاردة المركزية: تحضير ذاتي، مونوبلوك حتى 100 حصان، وصلة مرنة حتى 250 حصان، Split Case حتى 400 حصان، واستانلس لتحلية المياه.",
+        "en": "Complete range of horizontal centrifugal pumps: self-priming, monoblock up to 100 HP, flexible coupling up to 250 HP, split case up to 400 HP, and full stainless steel for desalination."
+      },
+      "paragraphs": {
+        "ar": [
+          "توفر شركتنا الجزيرة للهندسة والتوريدات الطلمبات السطحية الأفقية الطاردة المركزية ماركة لوبي الهندية حيث أننا الوكيل الوحيد لهم داخل جمهورية مصر العربية، وتشمل هذه الطلمبات خمسة خطوط إنتاج رئيسية تغطي الاستخدامات المنزلية والزراعية والصناعية ومحطات المياه والتحلية."
+        ],
+        "en": [
+          "El Gezira Engineering & Supplies is the sole agent in the Arab Republic of Egypt for Lubi surface horizontal centrifugal pumps, offering five comprehensive series spanning residential, agricultural, industrial, water station, and desalination applications."
+        ]
+      },
+      "featuresTitle": {
+        "ar": "الأنواع والقدرات المتوفرة",
+        "en": "Available Pump Series & Capacities"
+      },
+      "features": {
+        "ar": [
+          "الطلمبات الصغيرة التحضير الذاتي المصنوعة من الحديد الزهر عالي الجودة أو الاستانلس ستيل الخاصة بتوصيل المياه إلى المنازل والعمارات وخلافه.",
+          "الطلمبات الأفقية الطاردة المركزية المصنوعة من الحديد الزهر عالي الجودة أو الاستانلس ستيل المتصلة اتصالاً مباشراً بالمواتير الكهربائية (مونو بلوك) بقدرات حتى 100 حصان لنقل وتوصيل المياه إلى المنازل والمصانع والمزارع.",
+          "الطلمبات السطحية الأفقية الطاردة المركزية من الحديد الزهر أو الاستانلس ستيل المتصلة بالمواتير الكهربائية بوصلة مرنة بمقاسات وقدرات تصل إلى 250 حصان لمحطات المياه والمصانع والمزارع.",
+          "الطلمبات السطحية الأفقية ذات الريشة المشقوقة (Split Case) المصنوعة من الحديد الزهر عالي الجودة بقدرات مختلفة حتى 400 حصان لمحطات الرفع والمصانع.",
+          "الطلمبات السطحية الأفقية الطاردة المركزية المصنوعة بالكامل من الاستانلس ستيل بجميع مقاساتها وقدراتها حتى 250 حصان لمحطات تحلية المياه والمصانع."
+        ],
+        "en": [
+          "Small self-priming centrifugal pumps in high-quality cast iron or stainless steel for houses and residential buildings.",
+          "End-suction horizontal monoblock centrifugal pumps in cast iron or stainless steel up to 100 HP for factories, farms, and water transfer.",
+          "End-suction horizontal flexible coupling centrifugal pumps in cast iron or stainless steel up to 250 HP for factories and water stations.",
+          "Horizontal split-case pumps in high-quality cast iron reaching up to 400 HP for booster stations and heavy industrial plants.",
+          "Full stainless steel end-suction horizontal pumps up to 250 HP specially suited for water desalination plants and industrial processes."
+        ]
+      },
+      "specs": [
+        {
+          "label": {
+            "ar": "الماركة",
+            "en": "Brand"
+          },
+          "value": {
+            "ar": "Lubi — لوبي",
+            "en": "Lubi"
+          }
+        },
+        {
+          "label": {
+            "ar": "بلد المنشأ",
+            "en": "Origin"
+          },
+          "value": {
+            "ar": "الهند",
+            "en": "India"
+          }
+        },
+        {
+          "label": {
+            "ar": "مونو بلوك",
+            "en": "Monoblock"
+          },
+          "value": {
+            "ar": "حتى 100 حصان",
+            "en": "Up to 100 HP"
+          }
+        },
+        {
+          "label": {
+            "ar": "وصلة مرنة / استانلس",
+            "en": "Coupled / SS"
+          },
+          "value": {
+            "ar": "حتى 250 حصان",
+            "en": "Up to 250 HP"
+          }
+        },
+        {
+          "label": {
+            "ar": "Split Case",
+            "en": "Split Case"
+          },
+          "value": {
+            "ar": "حتى 400 حصان",
+            "en": "Up to 400 HP"
+          }
+        },
+        {
+          "label": {
+            "ar": "التطبيقات",
+            "en": "Applications"
+          },
+          "value": {
+            "ar": "منازل، مزارع، مصانع، تحلية، محطات رفع",
+            "en": "Buildings, Farms, Factories, Desalination"
+          }
+        }
+      ],
+      "brandLogo": "./images/lubi-logo-transparent.webp"
+    },
+    {
+      "id": "vertical-multistage-pumps",
+      "slug": "lubi-vertical-multistage-pumps",
+      "category": "surface-multistage",
+      "isPumpMenu": true,
+      "brand": {
+        "ar": "لوبي (Lubi)",
+        "en": "Lubi"
+      },
+      "origin": {
+        "ar": "تصنيع الهند",
+        "en": "Made in India"
+      },
+      "image": "./images/vertical-multistage-pumps.webp",
+      "shortTitle": {
+        "ar": "طلمبات رأسية متعددة المراحل",
+        "en": "Vertical Multistage Pumps"
+      },
+      "title": {
+        "ar": "طلمبات رأسية متعددة المراحل ماركة لوبي الهندية",
+        "en": "Lubi Vertical Multistage Pumps (Made in India)"
+      },
+      "badge": {
+        "ar": "ضغوط عالية | حتى 50 حصان",
+        "en": "High Pressure | Up to 50 HP"
+      },
+      "summary": {
+        "ar": "طلمبات رأسية طاردة مركزية متعددة المراحل من الاستانلس ستيل 304 و 316 بقدرات حتى 50 حصان لتطبيقات الضغط العالي ومحطات التحلية والكومباوندات ومجموعات الحريق.",
+        "en": "High-pressure vertical multistage centrifugal pumps in full stainless steel 304/316 or SS with cast iron ports, up to 50 HP for RO desalination, booster systems, compounds, and fire jockey duties."
+      },
+      "paragraphs": {
+        "ar": [
+          "توفر شركتنا الجزيرة للهندسة والتوريدات الطلمبات الرأسية الطاردة المركزية متعددة المراحل ماركة لوبي الهندية حيث أننا الوكيل الوحيد لهم داخل جمهورية مصر العربية.",
+          "وتوفر الشركة جميع مقاسات وقدرات هذه الأنواع من الطلمبات التي تصل إلى 50 حصان، وتتميز هذه الطلمبات بإنتاج ضغوط عالية مما يؤهلها للاستخدام في التطبيقات التي تحتاج ضغوط مياه عالية مثل نقل وضغط المياه في الفيلل والكومباوندات، ومحطات الغسيل، ومجموعات الحريق، ومحطات تحلية المياه، والمصانع وخلافه."
+        ],
+        "en": [
+          "El Gezira Engineering & Supplies is the sole agent in the Arab Republic of Egypt for Lubi vertical multistage pumps, supplying all required sizes and pressure stages.",
+          "Available in capacities up to 50 HP, these pumps deliver high discharge pressures ideal for villas, residential compounds, car washing stations, fire fighting systems, reverse-osmosis water desalination plants, and industrial facilities."
+        ]
+      },
+      "featuresTitle": {
+        "ar": "الأصناف والتكوينات المتوفرة",
+        "en": "Available Configurations"
+      },
+      "features": {
+        "ar": [
+          "طلمبات مصنوعة بالكامل من الاستانلس ستيل 304 و 316 وغيرها.",
+          "طلمبات مصنوعة من الاستانلس ستيل مع فتحات السحب والطرد من الحديد الزهر عالي الجودة.",
+          "قدرات متعددة تصل إلى 50 حصان لإنتاج ضغوط مياه مرتفعة بكفاءة واستقرار.",
+          "مثالية لمحطات تحلية المياه، الكومباوندات، الفيلل، محطات الغسيل، ومجموعات إطفاء الحريق."
+        ],
+        "en": [
+          "Full stainless steel 304, 316, and specialized grade construction.",
+          "Stainless steel hydraulic stack paired with heavy-duty cast iron inlet and discharge bases.",
+          "Power ratings up to 50 HP engineered for sustained high-pressure boosting.",
+          "Ideal for RO desalination plants, villas, compounds, washing stations, fire systems, and factories."
+        ]
+      },
+      "specs": [
+        {
+          "label": {
+            "ar": "الماركة",
+            "en": "Brand"
+          },
+          "value": {
+            "ar": "Lubi — لوبي",
+            "en": "Lubi"
+          }
+        },
+        {
+          "label": {
+            "ar": "بلد المنشأ",
+            "en": "Origin"
+          },
+          "value": {
+            "ar": "الهند",
+            "en": "India"
+          }
+        },
+        {
+          "label": {
+            "ar": "الخامات",
+            "en": "Materials"
+          },
+          "value": {
+            "ar": "استانلس 304 / 316 أو مع قواعد زهر",
+            "en": "SS 304 / 316 or SS + Cast Iron Base"
+          }
+        },
+        {
+          "label": {
+            "ar": "أقصى قدرة",
+            "en": "Max Power"
+          },
+          "value": {
+            "ar": "حتى 50 حصان",
+            "en": "Up to 50 HP"
+          }
+        },
+        {
+          "label": {
+            "ar": "السمة الرئيسية",
+            "en": "Key Strength"
+          },
+          "value": {
+            "ar": "ضغوط تشغيلية عالية",
+            "en": "High-Pressure Boosting"
+          }
+        },
+        {
+          "label": {
+            "ar": "التطبيقات",
+            "en": "Applications"
+          },
+          "value": {
+            "ar": "تحلية مياه، كومباوندات، حريق، مصانع",
+            "en": "Desalination, Compounds, Fire, Industry"
+          }
+        }
+      ],
+      "brandLogo": "./images/lubi-logo-transparent.webp"
+    },
+    {
+      "id": "sewage-drainage-pumps",
+      "slug": "lubi-sewage-drainage-pumps",
+      "category": "sewage-fire",
+      "isPumpMenu": true,
+      "brand": {
+        "ar": "لوبي (Lubi)",
+        "en": "Lubi"
+      },
+      "origin": {
+        "ar": "تصنيع الهند",
+        "en": "Made in India"
+      },
+      "image": "./images/sewage-drainage-pumps.webp",
+      "shortTitle": {
+        "ar": "طلمبات غاطسة صرف صحي ونزح",
+        "en": "Sewage & Drainage Submersible Pumps"
+      },
+      "title": {
+        "ar": "طلمبات غاطسة صرف صحي ونزح ماركة لوبي الهندية",
+        "en": "Lubi Sewage & Drainage Pumps (Made in India)"
+      },
+      "badge": {
+        "ar": "صرف صحي ومفرمة ونزح | حتى 50 حصان",
+        "en": "Sewage, Cutter & Drainage | Up to 50 HP"
+      },
+      "summary": {
+        "ar": "طلمبات صرف صحي غاطسة حتى 50 حصان، وطلمبات مزودة بمفرمة قاطعة داخلية حتى 30 حصان، وطلمبات نزح بمصفاة سفلية حتى 30 حصان لمياه الأمطار والجراجات والمشروعات الكبرى.",
+        "en": "Comprehensive sewage and dewatering line: sump & sanitary sewage pumps up to 50 HP, cutter-equipped sewage pumps up to 30 HP, and strainer drainage pumps up to 30 HP."
+      },
+      "paragraphs": {
+        "ar": [
+          "توفر شركتنا الجزيرة للهندسة والتوريدات طلمبات الصرف الصحي والنزح ماركة لوبي الهندية حيث أننا الوكيل الوحيد لهم داخل جمهورية مصر العربية، لتغطية كافة احتياجات الفيلل والفنادق والمستشفيات ومحطات الصرف الصحي ونزح مياه الأمطار والجراجات."
+        ],
+        "en": [
+          "El Gezira Engineering & Supplies is the sole agent in the Arab Republic of Egypt for Lubi sewage & drainage submersible pumps, serving villas, hotels, hospitals, sewage lift stations, compounds, and major construction sites."
+        ]
+      },
+      "featuresTitle": {
+        "ar": "الأنواع والقدرات المتوفرة",
+        "en": "Available Models & Applications"
+      },
+      "features": {
+        "ar": [
+          "طلمبات الصرف الصحي الصغيرة والكبيرة الخاصة برفع مياه الصرف الصحي بقدرات مختلفة حتى 50 حصان للفيلل والفنادق ومحطات الصرف الصحي والمصانع.",
+          "طلمبات الصرف الصحي المزودة بالمفرمة القاطعة الداخلية (Cutter) بقدرات حتى 30 حصان لرفع مياه الصرف الصحي في المحطات والفنادق والمستشفيات والمصانع.",
+          "طلمبات النزح المزودة بمصفاة سفلية (Strainer) بقدرات مختلفة حتى 30 حصان لنزح ورفع المياه في المشروعات الكبيرة ورفع مياه الأمطار والمياه من الجراجات والكومباوندات."
+        ],
+        "en": [
+          "Small sump & sanitary sewage pumps designed for lifting wastewater in villas, hotels, and factories.",
+          "Heavy-duty submersible sewage pumps up to 50 HP for hotels and municipal sewage stations.",
+          "Submersible sewage pumps equipped with internal cutter mechanism up to 30 HP for hotels, hospitals, factories, and lift stations.",
+          "Submersible drainage pumps with bottom strainer up to 30 HP for rainwater removal, basements/garages, compounds, and large infrastructure projects."
+        ]
+      },
+      "specs": [
+        {
+          "label": {
+            "ar": "الماركة",
+            "en": "Brand"
+          },
+          "value": {
+            "ar": "Lubi — لوبي",
+            "en": "Lubi"
+          }
+        },
+        {
+          "label": {
+            "ar": "بلد المنشأ",
+            "en": "Origin"
+          },
+          "value": {
+            "ar": "الهند",
+            "en": "India"
+          }
+        },
+        {
+          "label": {
+            "ar": "صرف صحي",
+            "en": "Sewage Pumps"
+          },
+          "value": {
+            "ar": "حتى 50 حصان",
+            "en": "Up to 50 HP"
+          }
+        },
+        {
+          "label": {
+            "ar": "مفرمة قاطعة (Cutter)",
+            "en": "Cutter Sewage"
+          },
+          "value": {
+            "ar": "حتى 30 حصان",
+            "en": "Up to 30 HP"
+          }
+        },
+        {
+          "label": {
+            "ar": "طلمبات نزح بمصفاة",
+            "en": "Strainer Drainage"
+          },
+          "value": {
+            "ar": "حتى 30 حصان",
+            "en": "Up to 30 HP"
+          }
+        },
+        {
+          "label": {
+            "ar": "التطبيقات",
+            "en": "Applications"
+          },
+          "value": {
+            "ar": "فنادق، مستشفيات، محطات صرف، أمطار وجراجات",
+            "en": "Hotels, Hospitals, Stations, Rainwater"
+          }
+        }
+      ],
+      "brandLogo": "./images/lubi-logo-transparent.webp"
+    },
+    {
+      "id": "fire-fighting",
+      "slug": "lubi-fire-fighting-systems",
+      "category": "sewage-fire",
+      "isPumpMenu": false,
+      "brand": {
+        "ar": "لوبي (Lubi)",
+        "en": "Lubi"
+      },
+      "origin": {
+        "ar": "تصنيع الهند",
+        "en": "Made in India"
+      },
+      "image": "./images/fire-fighting.webp",
+      "shortTitle": {
+        "ar": "مجموعات ووحدات إطفاء الحريق",
+        "en": "Fire Fighting Systems"
+      },
+      "title": {
+        "ar": "مجموعات إطفاء حريق ماركة لوبي الهندية",
+        "en": "Lubi Fire Fighting Systems (Made in India)"
+      },
+      "badge": {
+        "ar": "NFPA 20-UL | كهرباء + ديزل + جوكي",
+        "en": "NFPA 20-UL | Electric + Diesel + Jockey"
+      },
+      "summary": {
+        "ar": "مجموعات إطفاء حريق متكاملة مطابقة للمواصفات القياسية العالمية (NFPA 20-UL) تشمل الطلمبات الكهربائية والديزل والجوكي بجميع المحابس ولوحات التحكم حتى 250 حصان.",
+        "en": "Complete NFPA 20-UL compliant fire fighting pump packages including electric, diesel, and jockey pumps complete with valves and control panels up to 250 HP."
+      },
+      "paragraphs": {
+        "ar": [
+          "توفر شركتنا الجزيرة للهندسة والتوريدات طلمبات ومجموعات إطفاء الحريق من شركة لوبي الهندية حيث أننا الوكيل الوحيد لهم داخل جمهورية مصر العربية، جاهزة للتوريد والتركيب في المصانع والفنادق والمولات والمشروعات الكبرى."
+        ],
+        "en": [
+          "El Gezira Engineering & Supplies is the sole agent for Lubi fire fighting systems in the Arab Republic of Egypt, supplying complete engineered fire pump packages built to stringent international safety codes."
+        ]
+      },
+      "featuresTitle": {
+        "ar": "مكونات ومواصفات وحدات الإطفاء",
+        "en": "System Scope & Compliance"
+      },
+      "features": {
+        "ar": [
+          "جميع الطلمبات الخاصة بإطفاء الحريق تعمل بالمواتير الكهربائية أو بالماكينات الديزل بقدراتها المختلفة حتى 200 – 250 حصان.",
+          "مجموعات إطفاء حريق كاملة بجميع مشتملاتها ومطابقة للمواصفات القياسية العالمية (NFPA 20-UL).",
+          "تشمل المجموعة الطلمبات الكهربائية، والطلمبات الديزل، والطلمبات الجوكي (Jockey) كاملة بجميع المحابس ولوحات التحكم والملحقات."
+        ],
+        "en": [
+          "Fire fighting pumps driven by electric motors or diesel engines across capacities reaching 200–250 HP.",
+          "Complete fire fighting packages engineered in compliance with worldwide NFPA 20-UL standards.",
+          "Includes main electric pump, standby diesel pump, and jockey pump complete with manifolds, valves, and UL/NFPA control panels."
+        ]
+      },
+      "specs": [
+        {
+          "label": {
+            "ar": "الماركة",
+            "en": "Brand"
+          },
+          "value": {
+            "ar": "Lubi — لوبي",
+            "en": "Lubi"
+          }
+        },
+        {
+          "label": {
+            "ar": "بلد المنشأ",
+            "en": "Origin"
+          },
+          "value": {
+            "ar": "الهند",
+            "en": "India"
+          }
+        },
+        {
+          "label": {
+            "ar": "المواصفة القياسية",
+            "en": "Standard"
+          },
+          "value": {
+            "ar": "NFPA 20-UL",
+            "en": "NFPA 20-UL"
+          }
+        },
+        {
+          "label": {
+            "ar": "التشغيل",
+            "en": "Drive Types"
+          },
+          "value": {
+            "ar": "مواتير كهربائية + ديزل + جوكي",
+            "en": "Electric + Diesel + Jockey"
+          }
+        },
+        {
+          "label": {
+            "ar": "القدرات",
+            "en": "Capacity"
+          },
+          "value": {
+            "ar": "حتى 200 – 250 حصان",
+            "en": "Up to 200–250 HP"
+          }
+        },
+        {
+          "label": {
+            "ar": "المشتملات",
+            "en": "Accessories"
+          },
+          "value": {
+            "ar": "كاملة بالمحابس ولوحات التحكم",
+            "en": "Complete with Valves & Control Panels"
+          }
+        }
+      ],
+      "brandLogo": "./images/lubi-logo-transparent.webp"
+    },
+    {
+      "id": "solar-cells",
+      "slug": "lubi-solar-cells",
+      "category": "solar-cables",
+      "isPumpMenu": false,
+      "brand": {
+        "ar": "لوبي (Lubi)",
+        "en": "Lubi"
+      },
+      "origin": {
+        "ar": "تصنيع الهند",
+        "en": "Made in India"
+      },
+      "image": "./images/solar-cells.webp",
+      "shortTitle": {
+        "ar": "الخلايا الشمسية ومحطات الطاقة الشمسية",
+        "en": "Lubi Solar Cells & Solar Pumping Stations"
+      },
+      "title": {
+        "ar": "الخلايا الشمسية ماركة لوبي الهندية",
+        "en": "Lubi Solar Cells (Made in India)"
+      },
+      "badge": {
+        "ar": "محطات طاقة شمسية متكاملة وطلمبات غاطسة",
+        "en": "Turnkey Solar Stations & Solar Pumping"
+      },
+      "summary": {
+        "ar": "خلايا شمسية عالية الكفاءة ماركة لوبي الهندية بجميع المقاسات مع توريد وتركيب محطات الطاقة الشمسية بالكامل (شاسيهات، كابلات DC، إنفرترات) وتشغيل الطلمبات الغاطسة.",
+        "en": "High-efficiency Lubi solar panels in all required sizes with turnkey supply & installation of solar stations including structures, DC cables, inverters, and solar submersible pumps."
+      },
+      "paragraphs": {
+        "ar": [
+          "شركتنا الجزيرة للهندسة والتوريدات هي الوكيل الوحيد في جمهورية مصر العربية لشركة لوبي الهندية التي تقوم بتصنيع الخلايا الشمسية بأعلى المواصفات القياسية.",
+          "وتوفر شركتنا الجزيرة للهندسة والتوريدات الخلايا الشمسية بجميع المقاسات المطلوبة في السوق المصري عالية الجودة والكفاءة بأعلى المواصفات العالمية من ماركة لوبي الهندية.",
+          "وتقوم شركتنا بتوريد وتركيب جميع محطات الخلايا الشمسية بجميع مشتملاتها من شاسيهات وكابلات DC ووصلات الكابلات والإنفرترات، وكذلك تركيب وتوريد الطلمبات الغاطسة بجميع أنواعها التي تعمل على الخلايا الشمسية."
+        ],
+        "en": [
+          "El Gezira Engineering & Supplies is the sole agent in the Arab Republic of Egypt for Indian Lubi solar cells manufactured to the highest international quality standards.",
+          "Our company provides high-efficiency solar cells in all sizes and specifications required across Egypt.",
+          "We also supply and install complete solar power stations with all accessories including mounting stands/structures, DC cables, connectors, solar inverters, and solar-powered submersible deep well pumps."
+        ]
+      },
+      "featuresTitle": {
+        "ar": "مشتملات الحلول الشمسية المتكاملة",
+        "en": "Turnkey Solar Station Scope"
+      },
+      "features": {
+        "ar": [
+          "ألواح وخلايا شمسية عالية الجودة والكفاءة من شركة لوبي الهندية بجميع المقاسات.",
+          "توريد وتركيب محطات طاقة شمسية متكاملة شاملة الشاسيهات المعدنية.",
+          "توريد كابلات DC الأصلية ووصلات الكابلات والإنفرترات (Inverters).",
+          "تصميم وتوريد وتركيب أنظمة تشغيل الطلمبات الغاطسة بالطاقة الشمسية للمزارع والآبار."
+        ],
+        "en": [
+          "High-efficiency Lubi solar panels in all required ratings and dimensions.",
+          "Complete solar station installation including heavy-duty mounting structures.",
+          "Certified DC cables, connectors, and solar pump/power inverters.",
+          "Seamless integration with Lubi submersible deep well pumps for off-grid agricultural wells."
+        ]
+      },
+      "specs": [
+        {
+          "label": {
+            "ar": "الماركة",
+            "en": "Brand"
+          },
+          "value": {
+            "ar": "Lubi — لوبي",
+            "en": "Lubi"
+          }
+        },
+        {
+          "label": {
+            "ar": "بلد المنشأ",
+            "en": "Origin"
+          },
+          "value": {
+            "ar": "الهند",
+            "en": "India"
+          }
+        },
+        {
+          "label": {
+            "ar": "المشتملات",
+            "en": "System Scope"
+          },
+          "value": {
+            "ar": "ألواح + شاسيهات + كابلات DC + إنفرترات",
+            "en": "Panels + Stands + DC Cables + Inverters"
+          }
+        },
+        {
+          "label": {
+            "ar": "التكامل",
+            "en": "Integration"
+          },
+          "value": {
+            "ar": "تشغيل الطلمبات الغاطسة بالطاقة الشمسية",
+            "en": "Solar-Powered Submersible Pumping"
+          }
+        }
+      ],
+      "brandLogo": "./images/lubi-logo-transparent.webp"
+    },
+    {
+      "id": "paktel-cables",
+      "slug": "paktel-submersible-cables",
+      "category": "solar-cables",
+      "isPumpMenu": false,
+      "brand": {
+        "ar": "باكتل وسيفال (Paktel · Seval)",
+        "en": "Paktel & Seval Kablo"
+      },
+      "origin": {
+        "ar": "حسب نوع الكابل",
+        "en": "Depends on cable type"
+      },
+      "image": "./images/cables-pactel-seval.webp",
+      "shortTitle": {
+        "ar": "كابلات باكتل وسيفال للأعماق والطاقة الشمسية",
+        "en": "Pactel & Seval Submersible and Solar Cables"
+      },
+      "title": {
+        "ar": "توريد كابلات باكتل الغاطسة وكابلات سيفال للطاقة الشمسية",
+        "en": "Pactel Submersible Cables & Seval Solar Cable Supply"
+      },
+      "badge": {
+        "ar": "باكتل وسيفال | كابلات أعماق وطاقة شمسية",
+        "en": "Paktel & Seval | Submersible & Solar"
+      },
+      "summary": {
+        "ar": "باكتل وسيفال: حلول متكاملة لتوريد كابلات الأعماق الغاطسة وكابلات الطاقة للأنظمة والخلايا الشمسية، وفق احتياجات مشروعك.",
+        "en": "Paktel and Seval: cable supply solutions for deep-well submersible applications and photovoltaic power systems, tailored to your project."
+      },
+      "paragraphs": {
+        "ar": [
+          "شركتنا الجزيرة للهندسة والتوريدات هي الوكيل الوحيد في جمهورية مصر العربية لكابلات باكتل (Pactel) الكهربائية الغاطسة التركية.",
+          "وشركة باكتل (Pactel) التركية تعد من أكبر مصانع الكابلات بجميع أنواعها بأوروبا والشرق الأوسط وتقوم بتصنيع الكابلات بجميع أنواعها المختلفة بأعلى المواصفات الفنية العالمية.",
+          "وكابلات الأعماق الكهربائية الغاطسة مصنوعة من النحاس الشعر المطابق للمواصفات القياسية العالمية ومن أجود الخامات ويوجد بمخازن شركتنا جميع المقاسات المطلوبة بالأسواق المصرية.",
+          "كما نوفر توريد كابلات الطاقة الخاصة بالخلايا والأنظمة الشمسية ماركة سيفال (Seval Kablo)، ويُرجى الاستفسار عن المقاسات والمواصفات والتوافر عند الطلب."
+        ],
+        "en": [
+          "El Gezira Engineering & Supplies is the sole agent in the Arab Republic of Egypt for Turkish Pactel submersible cables.",
+          "Pactel Turkey is recognized as one of the leading cable manufacturers across Europe and the Middle East, producing cables engineered to strict international technical standards.",
+          "Pactel submersible cables are crafted from high-purity stranded copper with premium water-resistant insulation, stocked across all cross-sectional sizes needed in the Egyptian market.",
+          "We also supply Seval Kablo power cables for photovoltaic systems. Please enquire about sizes, specifications and availability."
+        ]
+      },
+      "featuresTitle": {
+        "ar": "مميزات كابلات الأعماق والطاقة الشمسية — باكتل وسيفال",
+        "en": "Submersible & Solar Cable Features — Paktel and Seval"
+      },
+      "features": {
+        "ar": [
+          "كابلات أعماق باكتل الغاطسة للآبار والطلمبات.",
+          "كابلات طاقة سيفال للأنظمة والخلايا الشمسية باللونين الأحمر والأسود حسب المتاح.",
+          "كابلات الأعماق مصنوعة من النحاس الشعر ومصممة للاستخدام في تطبيقات الغمر وفق مواصفات المنتج.",
+          "توريد الكابلات بالمقاسات والمواصفات المناسبة لاحتياجات المشروع؛ يرجى الاستفسار عن التوافر."
+        ],
+        "en": [
+          "Paktel submersible cables for wells and pumps.",
+          "Seval power cables for photovoltaic systems, in red and black subject to availability.",
+          "Submersible cables use stranded copper and are designed for immersion applications according to product specifications.",
+          "Cable sizes and specifications to suit your project; please enquire about availability."
+        ]
+      },
+      "specs": [
+        {
+          "label": {
+            "ar": "الماركة",
+            "en": "Brand"
+          },
+          "value": {
+            "ar": "باكتل وسيفال",
+            "en": "Paktel & Seval Kablo"
+          }
+        },
+        {
+          "label": {
+            "ar": "بلد المنشأ",
+            "en": "Origin"
+          },
+          "value": {
+            "ar": "تركيا",
+            "en": "Turkey"
+          }
+        },
+        {
+          "label": {
+            "ar": "الموصل",
+            "en": "Conductor"
+          },
+          "value": {
+            "ar": "نحاس شعر لكابلات الأعماق",
+            "en": "Stranded copper for submersible cables"
+          }
+        },
+        {
+          "label": {
+            "ar": "التوافر",
+            "en": "Stock"
+          },
+          "value": {
+            "ar": "يرجى الاستفسار عن المقاسات والتوافر",
+            "en": "Enquire about sizes and availability"
+          }
+        }
+      ],
+      "brandLogo": "./images/paktel-seval-logos.webp"
+    },
+    {
+      "id": "winding-wires",
+      "slug": "lubi-winding-wires",
+      "category": "solar-cables",
+      "isPumpMenu": false,
+      "brand": {
+        "ar": "لوبي (Lubi)",
+        "en": "Lubi"
+      },
+      "origin": {
+        "ar": "تصنيع الهند",
+        "en": "Made in India"
+      },
+      "image": "./images/winding-wires.webp",
+      "shortTitle": {
+        "ar": "أسلاك لف المحركات الغاطسة",
+        "en": "Lubi Submersible Motor Winding Wires"
+      },
+      "title": {
+        "ar": "أسلاك لف المحركات الكهربائية الأعماق الغاطسة ماركة لوبي الهندية",
+        "en": "Lubi Winding Wires for Submersible Deep Well Motors (Made in India)"
+      },
+      "badge": {
+        "ar": "عزل 3 طبقات بولي بروبلين | جميع الأقطار",
+        "en": "3-Layer Polypropylene | All Diameters"
+      },
+      "summary": {
+        "ar": "أسلاك لف مواتير غاطسة من أجود أنواع النحاس ومعزولة بـ 3 طبقات من البولي بروبلين بأقطار خارجية صغيرة مناسبة للف جميع ماركات المحركات الغاطسة.",
+        "en": "Premium copper submersible motor winding wires insulated with 3 layers of polypropylene for superior thermal protection and compact outer diameter."
+      },
+      "paragraphs": {
+        "ar": [
+          "توفر شركتنا الجزيرة للهندسة والتوريدات أسلاك لف المحركات الكهربائية الأعماق الغاطسة ماركة لوبي الهندية حيث أننا الوكيل الوحيد لها داخل جمهورية مصر العربية."
+        ],
+        "en": [
+          "El Gezira Engineering & Supplies is the sole agent in the Arab Republic of Egypt for Lubi winding wires designed specifically for rewinding submersible deep well motors."
+        ]
+      },
+      "featuresTitle": {
+        "ar": "المزايا الفنية لأسلاك اللف",
+        "en": "Technical Advantages"
+      },
+      "features": {
+        "ar": [
+          "مصنوعة من أجود أنواع النحاس عالي التوصيل.",
+          "معزولة بـ 3 طبقات من البولي بروبلين مما يرفع درجات العزل وكفاءة المواتير الغاطسة وقدرتها على تحمل درجات الحرارة العالية.",
+          "تتميز بالأقطار الخارجية الصغيرة التي تمكّنها من لف جميع المحركات الغاطسة من جميع الماركات بسهولة.",
+          "توفر الشركة جميع المقاسات وبجميع الأقطار المختلفة لتلبية كافة احتياجات السوق المصرية."
+        ],
+        "en": [
+          "Manufactured from high-purity copper for optimal electrical conductivity.",
+          "Triple-layer polypropylene insulation elevating dielectric protection and thermal resistance.",
+          "Compact outer diameters enabling effortless rewinding across all submersible motor brands.",
+          "Full range of diameters and gauges stocked to meet Egyptian market demands."
+        ]
+      },
+      "specs": [
+        {
+          "label": {
+            "ar": "الماركة",
+            "en": "Brand"
+          },
+          "value": {
+            "ar": "Lubi — لوبي",
+            "en": "Lubi"
+          }
+        },
+        {
+          "label": {
+            "ar": "بلد المنشأ",
+            "en": "Origin"
+          },
+          "value": {
+            "ar": "الهند",
+            "en": "India"
+          }
+        },
+        {
+          "label": {
+            "ar": "العزل",
+            "en": "Insulation"
+          },
+          "value": {
+            "ar": "3 طبقات بولي بروبلين",
+            "en": "3-Layer Polypropylene"
+          }
+        },
+        {
+          "label": {
+            "ar": "التوافق",
+            "en": "Compatibility"
+          },
+          "value": {
+            "ar": "جميع ماركات المحركات الغاطسة",
+            "en": "All Submersible Motor Brands"
+          }
+        }
+      ],
+      "brandLogo": "./images/lubi-logo-transparent.webp"
+    },
+    {
+      "id": "sagar-upvc-pipes",
+      "slug": "sagar-heavy-duty-upvc-column-pipes",
+      "category": "pipes",
+      "isPumpMenu": false,
+      "brand": {
+        "ar": "ساجار الهندية (Sagar)",
+        "en": "Sagar Polytechnik (India)"
+      },
+      "brandLogo": "./images/sagar-logo.webp",
+      "origin": {
+        "ar": "تصنيع الهند",
+        "en": "Made in India"
+      },
+      "image": "./images/sagar-pipes.webp",
+      "shortTitle": {
+        "ar": "مواسير أعماق ساجار الهندية uPVC شديدة التحمل",
+        "en": "Sagar Heavy-Duty uPVC Column Pipes (16 & 26 Bar)"
+      },
+      "title": {
+        "ar": "مواسير أعماق ساجار الهندية uPVC شديدة التحمل (متاح 16 بار و 26 بار)",
+        "en": "Sagar Heavy-Duty uPVC Submersible Column Pipes — 16 Bar & 26 Bar (Made in India)"
+      },
+      "badge": {
+        "ar": "uPVC شديدة التحمل | متاح 16 بار و 26 بار",
+        "en": "Heavy-Duty uPVC | 16 Bar & 26 Bar"
+      },
+      "summary": {
+        "ar": "مواسير أعماق uPVC شديدة التحمل ماركة ساجار الهندية (Sagar Polytechnik) متوفرة بضغوط 16 بار و 26 بار ومزودة بقفل أمان مزدوج 2X SÓLIDO LOCK لتحمل الآبار العميقة ومقاومة الصدأ والأملاح.",
+        "en": "Indian Sagar Polytechnik heavy-duty uPVC submersible column pipes available in 16 Bar and 26 Bar pressure ratings with 2X SÓLIDO LOCK double-locking threads for deep-well durability."
+      },
+      "paragraphs": {
+        "ar": [
+          "توفر شركة الجزيرة للهندسة والتوريدات مواسير الأعماق الغاطسة ماركة ساجار الهندية (Sagar Polytechnik Ltd — Since 1988) المصنوعة من خامة uPVC شديدة التحمل المصممة خصيصاً لتحمل الأوزان العالية لطلمبات الأعماق وضغوط المياه الشديدة داخل الآبار.",
+          "تتوفر مواسير ساجار الهندية uPVC شديدة التحمل بضغطين رئيسيين لتلبية جميع أعماق الآبار: ضغط 16 بار وضغط 26 بار، مع نظام تثبيت محكم (2X SÓLIDO LOCK) يمنع الفك أو التسريب ويضمن عمراً تشغيلياً طويلاً ومقاومة كاملة للصدأ والتآكل والأملاح."
+        ],
+        "en": [
+          "El Gezira Engineering & Supplies supplies original Indian Sagar Polytechnik Ltd (Since 1988) heavy-duty uPVC submersible column pipes engineered to withstand high hydrostatic pressures and heavy pump loads in deep borewells.",
+          "Sagar heavy-duty uPVC pipes are available in both 16 Bar and 26 Bar pressure ratings, equipped with the reinforced 2X SÓLIDO LOCK square-thread coupler system for leak-proof, corrosion-free operation across agricultural and industrial wells."
+        ]
+      },
+      "featuresTitle": {
+        "ar": "أبرز مميزات مواسير ساجار الهندية uPVC شديدة التحمل",
+        "en": "Key Advantages of Sagar Heavy-Duty uPVC Pipes"
+      },
+      "features": {
+        "ar": [
+          "مصنوعة من خامة uPVC شديدة التحمل المقاومة تماماً للصدأ والتآكل والأملاح والبكتيريا.",
+          "متاحة بضغطين قياسيين: 16 بار و 26 بار لتناسب مختلف أعماق الآبار وقدرات الطلمبات.",
+          "مزودة بنظام القفل المزدوج 2X SÓLIDO LOCK مع قلاووظ مربع عالي المتانة وحلقة مطاطية مانعة للتسريب.",
+          "سطح داخلي أملس يقلل الفاقد بالاحتكاك ويرفع كفاءة تصرف الطلمبة ويوفر استهلاك الكهرباء.",
+          "خفيفة الوزن وسهلة الفك والتركيب مقارنة بالمواسير الحديدية مع قدرة شد عالية لحمل الطلمبة وعمود المياه."
+        ],
+        "en": [
+          "Manufactured from heavy-duty uPVC completely immune to rust, corrosion, scaling, and saline groundwater.",
+          "Available in 16 Bar and 26 Bar pressure classes to cover shallow, medium, and ultra-deep wells.",
+          "Equipped with 2X SÓLIDO LOCK dual-locking mechanism, high-tensile square threads, and leak-proof EPDM sealing rings.",
+          "Mirror-smooth inner bore minimizes friction head loss, increasing pump discharge and lowering power consumption.",
+          "Lightweight for fast installation and maintenance while offering superior tensile strength to support heavy submersible pumps."
+        ]
+      },
+      "specs": [
+        {
+          "label": {
+            "ar": "الماركة",
+            "en": "Brand"
+          },
+          "value": {
+            "ar": "ساجار — Sagar Polytechnik (منذ 1988)",
+            "en": "Sagar Polytechnik Ltd (Since 1988)"
+          }
+        },
+        {
+          "label": {
+            "ar": "بلد المنشأ",
+            "en": "Origin"
+          },
+          "value": {
+            "ar": "الهند",
+            "en": "India"
+          }
+        },
+        {
+          "label": {
+            "ar": "الخامة",
+            "en": "Material"
+          },
+          "value": {
+            "ar": "uPVC شديدة التحمل",
+            "en": "Heavy-Duty uPVC"
+          }
+        },
+        {
+          "label": {
+            "ar": "الضغوط المتاحة",
+            "en": "Pressure Ratings"
+          },
+          "value": {
+            "ar": "متاح 16 بار و 26 بار",
+            "en": "16 Bar & 26 Bar Available"
+          }
+        },
+        {
+          "label": {
+            "ar": "نظام التثبيت",
+            "en": "Locking System"
+          },
+          "value": {
+            "ar": "قفل أمان مزدوج 2X SÓLIDO LOCK",
+            "en": "2X SÓLIDO LOCK Dual Coupling"
+          }
+        },
+        {
+          "label": {
+            "ar": "التطبيقات",
+            "en": "Applications"
+          },
+          "value": {
+            "ar": "مواسير رفع لطلمبات الأعماق والآبار والري",
+            "en": "Deep Well Submersible Riser & Irrigation"
+          }
+        }
+      ]
+    }
+  ]
+}
