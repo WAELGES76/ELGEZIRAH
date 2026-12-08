@@ -1,5 +1,5 @@
 /* GES installable site: network-first for updates, saved resources as fallback. */
-const CACHE='ges-site-v6';
+const CACHE='ges-site-v9';
 const SHELL=['./','./index.html','./cloud-config.js','./cloud-loader.js','./manifest.webmanifest','./media/app-icon-180.png','./media/app-icon-192.png','./media/app-icon-512.png','./media/fonts/cairo-arabic.woff2','./media/fonts/cairo-latin.woff2'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',event=>{event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('ges-site-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
