@@ -21,7 +21,7 @@
     "statBranches": "3"
   },
   "contact": {
-    "domain": "elgeszirah-es.com",
+    "domain": "elgezirahes.com",
     "showWhatsapp": true,
     "whatsappNumber": "201006244033",
     "whatsappDisplay": "01006244033",
@@ -37,12 +37,13 @@
         "enabled": true
       }
     ],
-    "accountsEmail": "account@elgeszirah-es.com",
+    "accountsEmail": "accounts@elgezirahes.com",
     "salesEmail": "elgezirahes@gmail.com",
     "salesEmails": [
       "elgezirahes@gmail.com",
       "waelges1@gmail.com",
-      "sales@elgeszirah-es.com"
+      "elgezirahes@elgezirahes.com",
+      "wael@elgezirahes.com"
     ],
     "branches": [
       {
@@ -101,15 +102,22 @@
   },
   "images": {
     "logo": "./images/ges-logo-new.webp",
-    "heroBackground": "./media/header-pivot-selected.webp",
-    "heroPanorama": "./media/company-panorama-ges-new.webp",
+    "heroBackground": "./media/hero-panorama-composite.jpg",
+    "heroPanorama": "./media/hero-panorama-composite.jpg",
     "bgAgriculture": "./media/optimized/bg-agriculture.webp",
     "bgSolar": "./media/optimized/bg-solar.webp",
     "bgFactory": "./media/optimized/bg-factory.webp",
     "bgIrrigation": "./media/optimized/bg-irrigation.webp",
     "contactFarm": "./media/contact-farm.webp",
     "sectorCables": "./media/sector-pipes-cables.webp",
-    "pumpVisual": "./media/farm-well-scene.webp"
+    "pumpVisual": "./media/farm-well-scene.webp",
+    "aboutImage": "./media/company-panorama-ges-new.webp",
+    "sectorBrand1": "./media/sector-brand-1.webp",
+    "sectorBrand2": "./media/sector-brand-2.webp",
+    "sectorBrand3": "./media/sector-brand-3.webp",
+    "sectorBrand4": "./media/sector-brand-4.webp",
+    "sectorBrand5": "./media/sector-brand-5.webp",
+    "sectorBrand6": "./media/sector-brand-6.webp"
   },
   "imageStyles": {},
   "theme": {
@@ -129,7 +137,8 @@
     "waterFloorEffect": false,
     "showFloatingParticles": false,
     "headerShimmer": false,
-    "cardTiltHover": false
+    "cardTiltHover": false,
+    "sectorCardStyle": "rounded"
   },
   "sections": {
     "showKpis": true,
